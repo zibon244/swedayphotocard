@@ -1,0 +1,23 @@
+/* রং বদলাতে চাইলে এখানে বদলান */
+:root{--bg:#f7f7f2;--text:#161616;--blue:#3b73bf;--yellow:#fde45c;--grid:#e6e6df;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:44px 44px;color:var(--text);font-family:'Space Grotesk',system-ui,sans-serif;padding:20px}
+main{max-width:920px;margin:auto;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+h1{width:100%;margin:0;font-size:clamp(2rem,7vw,3.6rem);letter-spacing:-.02em}
+h1 span{color:var(--blue)}
+form{flex:1 1 280px;background:#fff;border:2px solid var(--text);border-radius:18px;box-shadow:5px 5px 0 var(--text);padding:18px;display:grid;gap:14px}
+label{display:grid;gap:5px;font-weight:700}
+input,select,button{font:inherit;color:inherit;background:#fff;border:2px solid var(--text);border-radius:10px;padding:10px;width:100%}
+input[type=range]{accent-color:var(--blue)}
+button{background:var(--yellow);border-radius:40px;box-shadow:4px 4px 0 var(--text);font-weight:700;cursor:pointer}
+button:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--text)}
+canvas{flex:1 1 320px;max-width:100%;width:420px;height:auto;border:2px solid var(--text);border-radius:18px;box-shadow:6px 6px 0 var(--text);touch-action:none;cursor:grab}
+p{margin:0;font-size:.9rem}
+.timer{width:100%;display:flex;gap:10px;flex-wrap:wrap}
+.timer div{background:var(--text);color:#fff;border-radius:12px;padding:8px 14px;text-align:center;min-width:72px}
+.timer b{display:block;font-size:1.7rem;color:var(--yellow);font-variant-numeric:tabular-nums}
+.themes{display:flex;gap:10px}
+.themes button{width:40px;height:40px;padding:0;border-radius:50%}
+.float{position:fixed;font-size:2rem;pointer-events:none;animation:bob 4s ease-in-out infinite alternate;z-index:-1}
+@keyframes bob{to{transform:translateY(-24px) rotate(12deg)}}
+@media(prefers-reduced-motion:reduce){.float{animation:none}}
