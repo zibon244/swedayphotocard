@@ -223,6 +223,13 @@ $("copy").onclick = async () => {
   setTimeout(() => $("copy").textContent = "Copy caption", 2000);
 };
 
+// Messenger/Facebook/Instagram-এর ভেতরে খুললে সতর্কবার্তা দেখায়
+if (/FBAN|FBAV|FB_IAB|Messenger|Instagram/i.test(navigator.userAgent)) {
+  const note = document.createElement("div");
+  note.textContent = "For download to work, tap the ⋮ menu and choose \"Open in browser\".";
+  note.style.cssText = "background:#fde45c;color:#161616;border:2px solid #161616;border-radius:12px;padding:12px;margin-bottom:16px;font-weight:700;text-align:center";
+  document.body.prepend(note);
+}
 draw();
 // font load হওয়ার পর আবার আঁকা
 document.fonts.load("700 40px 'Space Grotesk'").then(draw);
